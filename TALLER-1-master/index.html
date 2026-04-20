@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Series</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+    <div class="bg-info bg-opacity-75 py-3 px-4 mb-4 d-flex align-items-center">
+        
+        <div class="bg-dark text-white px-2 py-1 rounded-1 text-center me-3 lh-1">
+            <span class="fw-bold d-block">TV</span>
+            <small class="text-secondary d-block" style="font-size: 0.65rem;">SERIES</small>
+        </div>
+        
+        <h4 class="m-0 text-dark fw-normal">TV Series</h4>
+    </div>
+
+    <div class="container-fluid px-4">
+        <div class="row">
+            <!-- Column with the list of series -->
+            <div class="col-12 col-md-8 col-lg-8">
+                <table class="table table-hover align-middle">
+                    <thead>
+                        <tr>
+                            <th scope="col" class="fw-bold">#</th>
+                            <th scope="col" class="fw-bold">Name</th>
+                            <th scope="col" class="fw-bold">Channel</th>
+                            <th scope="col" class="fw-bold">Seasons</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaSeries">
+                    </tbody>
+                </table>
+            </div>
+            <!-- Column where the card with the series details will be rendered -->
+            <div class="col-12 col-md-4 col-lg-4" id="serie-card-container">
+                <!-- The details card will be injected here by the script -->
+            </div>
+        </div>
+    </div>
+
+    <p id="averageSeasons" class="mt-1 ms-5 text-dark"></p>
+
+    <script type="module" src="./scripts/main.js"></script>
+
+</body>
+</html>
